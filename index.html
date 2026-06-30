@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the finest local and imported gold, diamond collections, and luxury earrings at Al-Nema Jewelry (مجوهرات النعمة) in Jordan. Browse our branches and collections.">
+  <title>Al-Nema Jewelry | مجوهرات النعمة</title>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="container header-container">
+      <!-- Logo and Brand -->
+      <a href="#home" class="logo-wrapper">
+        <img src="assets/logo.png" alt="Al-Nema Jewelry Logo" class="brand-logo">
+        <div class="brand-text">
+          <h1 class="brand-name lang-en">Al-Nema Jewelry</h1>
+          <h1 class="brand-name lang-ar">مجوهرات النعمة</h1>
+          <p class="brand-subtitle lang-en">The Finest Jewelry & Watches</p>
+          <p class="brand-subtitle lang-ar">أرقى المجوهرات والساعات</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="desktop-nav">
+        <ul>
+          <li>
+            <a href="#home" class="nav-link active">
+              <span class="lang-en">Home</span>
+              <span class="lang-ar">الرئيسية</span>
+            </a>
+          </li>
+          <li>
+            <a href="#collections" class="nav-link">
+              <span class="lang-en">Collections</span>
+              <span class="lang-ar">التشكيلات</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link">
+              <span class="lang-en">Our Story</span>
+              <span class="lang-ar">قصتنا</span>
+            </a>
+          </li>
+          <li>
+            <a href="#branches" class="nav-link">
+              <span class="lang-en">Branches</span>
+              <span class="lang-ar">فروعنا</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link btn-gold-outline">
+              <span class="lang-en">Contact Us</span>
+              <span class="lang-ar">اتصل بنا</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Language Toggle Button -->
+      <button id="lang-toggle-btn" class="lang-toggle header-lang-toggle" onclick="toggleLanguage()" aria-label="Switch Language">
+        <span class="lang-en"><i class="fa-solid fa-globe"></i> عربي</span>
+        <span class="lang-ar"><i class="fa-solid fa-globe"></i> English</span>
+      </button>
+
+      <!-- Mobile Hamburger Menu Button -->
+      <button class="mobile-menu-btn" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <img src="assets/logo.png" alt="Al-Nema Logo" class="drawer-logo">
+      <button class="close-drawer-btn" onclick="toggleMobileMenu()">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#home" onclick="toggleMobileMenu()"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a></li>
+      <li><a href="#collections" onclick="toggleMobileMenu()"><span class="lang-en">Collections</span><span class="lang-ar">التشكيلات</span></a></li>
+      <li><a href="#about" onclick="toggleMobileMenu()"><span class="lang-en">Our Story</span><span class="lang-ar">قصتنا</span></a></li>
+      <li><a href="#branches" onclick="toggleMobileMenu()"><span class="lang-en">Branches</span><span class="lang-ar">فروعنا</span></a></li>
+      <li><a href="#contact" onclick="toggleMobileMenu()" class="drawer-cta"><span class="lang-en">Contact Us</span><span class="lang-ar">اتصل بنا</span></a></li>
+      <li class="drawer-lang-li">
+        <button class="lang-toggle drawer-lang-toggle" onclick="toggleLanguage(); toggleMobileMenu();">
+          <span class="lang-en"><i class="fa-solid fa-globe"></i> عربي</span>
+          <span class="lang-ar"><i class="fa-solid fa-globe"></i> English</span>
+        </button>
+      </li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay" onclick="toggleMobileMenu()"></div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge-gold lang-en">ESTABLISHED IN JORDAN</div>
+        <div class="badge-gold lang-ar">تأسست في الأردن</div>
+        
+        <h2 class="hero-title lang-en">Elegance That Speaks of Heritage</h2>
+        <h2 class="hero-title lang-ar">أناقة تروي حكاية الأصالة</h2>
+        
+        <p class="hero-description lang-en">Explore the finest local and imported gold designs crafted for your precious moments. Over 26 years of trust, quality, and exceptional customer service.</p>
+        <p class="hero-description lang-ar">اكتشفوا أرقى تصاميم الذهب المحلي والمستورد المصاغة خصيصاً لأوقاتكم الثمينة. أكثر من 26 عاماً من الثقة، الجودة، والخدمة المميزة.</p>
+        
+        <div class="hero-actions">
+          <a href="#collections" class="btn-gold">
+            <span class="lang-en">Explore Collections</span>
+            <span class="lang-ar">تصفح التشكيلات</span>
+            <i class="fa-solid fa-arrow-right-long icon-dir"></i>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span class="lang-en">Inquire Now</span>
+            <span class="lang-ar">استفسر الآن</span>
+            <i class="fa-solid fa-comments"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Showcase -->
+  <section id="collections" class="collections-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle lang-en">Curated Gold & Jewelry</span>
+        <span class="section-subtitle lang-ar">ذهب ومجوهرات منتقاة</span>
+        <h3 class="section-title lang-en">Our Signature Collections</h3>
+        <h3 class="section-title lang-ar">مجموعاتنا المتميزة</h3>
+        <div class="divider"></div>
+      </div>
+
+      <!-- Categories Navigation -->
+      <div class="collections-filter">
+        <button class="filter-btn active" onclick="filterCategory('all')">
+          <span class="lang-en">All Categories</span>
+          <span class="lang-ar">جميع التشكيلات</span>
+        </button>
+        <button class="filter-btn" onclick="filterCategory('bracelets')">
+          <span class="lang-en">Bracelets</span>
+          <span class="lang-ar">الأساور</span>
+        </button>
+        <button class="filter-btn" onclick="filterCategory('necklaces')">
+          <span class="lang-en">Necklaces</span>
+          <span class="lang-ar">القلادات والعقود</span>
+        </button>
+        <button class="filter-btn" onclick="filterCategory('rings')">
+          <span class="lang-en">Rings</span>
+          <span class="lang-ar">الخواتم</span>
+        </button>
+        <button class="filter-btn" onclick="filterCategory('sets')">
+          <span class="lang-en">Bridal Sets</span>
+          <span class="lang-ar">الأطقم الكاملة</span>
+        </button>
+        <button class="filter-btn" onclick="filterCategory('earrings')">
+          <span class="lang-en">Earrings</span>
+          <span class="lang-ar">الأقراط</span>
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Card 1: Bracelets (Sheikh-style) -->
+        <article class="product-card" data-category="bracelets">
+          <div class="product-img-wrapper">
+            <img src="assets/bracelet.png" alt="Gold Sheikh-Style Woven Bracelet" class="product-img">
+            <span class="badge-card lang-en">Best Seller</span>
+            <span class="badge-card lang-ar">الأكثر مبيعاً</span>
+            <!-- Interactive Hover Video Overlay (Simulating Video Reel Showcase) -->
+            <div class="video-overlay" onclick="openVideoModal('assets/bracelet.png', 'Sheikh-Style Gold Bracelet', 'اسوارة الشيخية المميزة')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Local Craftsmanship</span>
+              <span class="product-origin lang-ar">صياغة محلية فاخرة</span>
+            </div>
+            <h4 class="product-title lang-en">The "Sheikh-Style" Woven Bracelet</h4>
+            <h4 class="product-title lang-ar">الأسوارة الشيخية العريضة</h4>
+            <p class="product-desc lang-en">A majestic, wide flat-woven gold bracelet representing local Jordanian heritage and master craftsmanship.</p>
+            <p class="product-desc lang-ar">اسوارة الشيخية العريضة الشهيرة، بنقشتها المنسوجة يدوياً لتعكس الأصالة والجمال التراثي الأردني.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Sheikh%20Style%20Gold%20Bracelet" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Necklaces -->
+        <article class="product-card" data-category="necklaces">
+          <div class="product-img-wrapper">
+            <img src="assets/necklace.png" alt="Gold Coin Drop Necklace" class="product-img">
+            <div class="video-overlay" onclick="openVideoModal('assets/necklace.png', 'Traditional Gold Coin Necklace', 'عقد الليرات التراثي')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Traditional Design</span>
+              <span class="product-origin lang-ar">تصميم تراثي عريق</span>
+            </div>
+            <h4 class="product-title lang-en">Traditional Coin-Style Drop Necklace</h4>
+            <h4 class="product-title lang-ar">عقد الليرات التراثي الفاخر</h4>
+            <p class="product-desc lang-en">An elegant dangling coin necklace featuring carefully polished gold coins on an intricate hand-crafted chain.</p>
+            <p class="product-desc lang-ar">عقد الليرات الذهبية المتدلية الأنيق، يجمع بين كلاسيكية الليرة واللمسة العصرية المناسبة لكل الأوقات.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Traditional%20Gold%20Coin%20Necklace" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Rings -->
+        <article class="product-card" data-category="rings">
+          <div class="product-img-wrapper">
+            <img src="assets/ring.png" alt="Gold Diamond Ring" class="product-img">
+            <span class="badge-card lang-en">New Arrival</span>
+            <span class="badge-card lang-ar">وصل حديثاً</span>
+            <div class="video-overlay" onclick="openVideoModal('assets/ring.png', 'Emerald and Diamond Gold Ring', 'خاتم الألماس والذهب')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">18K Gold & Diamonds (عيار 18 وألماس)</span>
+              <span class="product-origin lang-en">Imported Luxury</span>
+              <span class="product-origin lang-ar">مستورد فاخر</span>
+            </div>
+            <h4 class="product-title lang-en">Luxury Diamond Solitaire Ring</h4>
+            <h4 class="product-title lang-ar">خاتم السوليتير المرصع بالألماس</h4>
+            <p class="product-desc lang-en">A stunning diamond ring crafted with high-quality gold setting, designed to sparkle from every angle.</p>
+            <p class="product-desc lang-ar">خاتم الماس سوليتير استثنائي، مصاغ بكل دقة وحرفية ليعكس بريق الألماس النقي مع الذهب اللامع.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Luxury%20Diamond%20Ring" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Sets -->
+        <article class="product-card" data-category="sets">
+          <div class="product-img-wrapper">
+            <img src="assets/bridal-set.png" alt="Bridal Gold Set" class="product-img">
+            <div class="video-overlay" onclick="openVideoModal('assets/bridal-set.png', 'Royal Bridal Gold Set', 'طقم العروس الملكي')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Bridal Collection</span>
+              <span class="product-origin lang-ar">مجموعة العروس</span>
+            </div>
+            <h4 class="product-title lang-en">Royal Bridal Gold Set</h4>
+            <h4 class="product-title lang-ar">طقم العروس الملكي المتكامل</h4>
+            <p class="product-desc lang-en">A complete premium gold set including matching necklace, earrings, and bracelet, made for unforgettable wedding nights.</p>
+            <p class="product-desc lang-ar">طقم ذهب كامل للعروس يضم طوقاً، وأقراطاً، وأسوارة متناسقة، يجمع بين فخامة الحضور ودقة التفاصيل.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Royal%20Bridal%20Gold%20Set" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Earrings -->
+        <article class="product-card" data-category="earrings">
+          <div class="product-img-wrapper">
+            <img src="assets/earrings.png" alt="Luxury Gold Earrings" class="product-img">
+            <div class="video-overlay" onclick="openVideoModal('assets/earrings.png', 'Intricate Gold Drop Earrings', 'أقراط الذهب المتدلية الفاخرة')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Feminine Design</span>
+              <span class="product-origin lang-ar">صياغة أنثوية راقية</span>
+            </div>
+            <h4 class="product-title lang-en">Intricate Gold Drop Earrings</h4>
+            <h4 class="product-title lang-ar">أقراط الذهب المتدلية الفاخرة</h4>
+            <p class="product-desc lang-en">Exquisite 21K gold drop earrings with delicate filigree details and sparkling micro-diamonds, designed for soft luxury.</p>
+            <p class="product-desc lang-ar">أقراط ذهب عيار 21 بتفاصيل مفرغة دقيقة من الذهب الخالص، متدلية بأناقة لتناسب إطلالتك الفاخرة.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Intricate%20Gold%20Drop%20Earrings" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Rings (Calligraphy) -->
+        <article class="product-card" data-category="rings">
+          <div class="product-img-wrapper">
+            <img src="assets/calligraphy-ring.png" alt="Arabic Calligraphy Gold Band" class="product-img">
+            <span class="badge-card lang-en">Customizable</span>
+            <span class="badge-card lang-ar">قابل للتخصيص</span>
+            <div class="video-overlay" onclick="openVideoModal('assets/calligraphy-ring.png', 'Arabic Calligraphy Gold Band', 'محبس الخط العربي')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Heritage Collection</span>
+              <span class="product-origin lang-ar">صياغة الحروف العربية</span>
+            </div>
+            <h4 class="product-title lang-en">Arabic Calligraphy Gold Band</h4>
+            <h4 class="product-title lang-ar">محبس الذهب بالخط العربي</h4>
+            <p class="product-desc lang-en">A beautiful 21K gold wedding band engraved with elegant customized Arabic calligraphy, merging modern style with history.</p>
+            <p class="product-desc lang-ar">محبس صُنع من ذهب عيار 21 نقي مدموج بنقشات الخط العربي الأنيقة، قابل لصياغة اسمك أو عبارة خاصة.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Arabic%20Calligraphy%20Gold%20Band" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7: Earrings (Star Studs) -->
+        <article class="product-card" data-category="earrings">
+          <div class="product-img-wrapper">
+            <img src="assets/star-studs.png" alt="Royal Gold Star Studs" class="product-img">
+            <div class="video-overlay" onclick="openVideoModal('assets/star-studs.png', 'Royal Gold Star Studs', 'أقراط النجمة الملكية')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Daily Elegance</span>
+              <span class="product-origin lang-ar">أناقة يومية</span>
+            </div>
+            <h4 class="product-title lang-en">Royal Gold Star Studs</h4>
+            <h4 class="product-title lang-ar">أقراط النجمة الملكية الفاخرة</h4>
+            <p class="product-desc lang-en">Gleaming 21K gold star stud earrings encrusted with delicate micro-diamonds, perfect for everyday premium shine.</p>
+            <p class="product-desc lang-ar">أقراط ناعمة من الذهب الصافي عيار 21 بشكل نجمة مرصعة ببريق الألماس الخفيف لتمنحكِ إشراقة يومية مميزة.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Royal%20Gold%20Star%20Studs" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8: Necklaces (Choker) -->
+        <article class="product-card" data-category="necklaces">
+          <div class="product-img-wrapper">
+            <img src="assets/choker.png" alt="Delicate Gold Choker" class="product-img">
+            <div class="video-overlay" onclick="openVideoModal('assets/choker.png', 'Delicate Gold Choker Necklace', 'طوق الذهب الناعم')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Modern Style</span>
+              <span class="product-origin lang-ar">تصميم عصري</span>
+            </div>
+            <h4 class="product-title lang-en">Delicate Gold Choker Necklace</h4>
+            <h4 class="product-title lang-ar">طوق الذهب الناعم العصري</h4>
+            <p class="product-desc lang-en">A modern, delicate 21K gold choker necklace featuring dangling leaf charms that catch the light with every move.</p>
+            <p class="product-desc lang-ar">عقد طوق (تشوكر) ناعم وعصري من الذهب الخالص عيار 21، مزين بوريقات ذهبية متدلية تنساب برقة متناهية.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Delicate%20Gold%20Choker%20Necklace" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 9: Bracelets (Bangles Set) -->
+        <article class="product-card" data-category="bracelets">
+          <div class="product-img-wrapper">
+            <img src="assets/bangles.png" alt="Set of Traditional Gold Bangles" class="product-img">
+            <span class="badge-card lang-en">Heritage</span>
+            <span class="badge-card lang-ar">تراثي</span>
+            <div class="video-overlay" onclick="openVideoModal('assets/bangles.png', 'Traditional Gold Bangles Set', 'طقم غوايش الذهب التراثية')">
+              <span class="play-icon"><i class="fa-solid fa-circle-play"></i></span>
+              <span class="overlay-text lang-en">Watch Reel (Showcase)</span>
+              <span class="overlay-text lang-ar">مشاهدة الفيديو التقديمي</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-karat">21K Gold (ذهب عيار 21)</span>
+              <span class="product-origin lang-en">Traditional Set</span>
+              <span class="product-origin lang-ar">بناجر مدموغة</span>
+            </div>
+            <h4 class="product-title lang-en">Traditional Gold Bangles Set</h4>
+            <h4 class="product-title lang-ar">طقم غوايش الذهب التراثية</h4>
+            <p class="product-desc lang-en">A set of four beautifully engraved 21K gold bangles featuring traditional Middle Eastern geometric carvings.</p>
+            <p class="product-desc lang-ar">طقم غوايش (بناجر) ذهب عيار 21 يضم أربع قطع منقوشة بنقوشات كلاسيكية ناعمة تعكس فخامة الحضور.</p>
+            <div class="product-action-row">
+              <span class="product-price-range">$$$</span>
+              <a href="https://wa.me/962792939196?text=Interested%20in%20Traditional%20Gold%20Bangles%20Set" class="btn-whatsapp-sm" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Order</span><span class="lang-ar">اطلب الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Social Media CTA Link -->
+      <div class="collection-cta-bottom">
+        <p class="lang-en">Want to see our latest arrivals posted daily?</p>
+        <p class="lang-ar">هل تودون رؤية أحدث الموديلات التي تصلنا يومياً؟</p>
+        <div class="cta-social-buttons">
+          <a href="https://facebook.com/Nema.Jewelery" target="_blank" class="social-btn fb-btn"><i class="fa-brands fa-facebook"></i> Facebook Page (112K)</a>
+          <a href="https://instagram.com/al.nema.jewelery" target="_blank" class="social-btn ig-btn"><i class="fa-brands fa-instagram"></i> Instagram (@al.nema.jewelery)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Heritage Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Showroom Image Display -->
+        <div class="about-img-container">
+          <img src="assets/showroom.png" alt="Al-Nema Jewelry Showroom" class="showroom-img">
+          <div class="about-experience-badge">
+            <span class="num">26+</span>
+            <span class="lbl lang-en">Years of Trust</span>
+            <span class="lbl lang-ar">عاماً من الثقة</span>
+          </div>
+        </div>
+
+        <!-- About Text Details -->
+        <div class="about-text-content">
+          <span class="section-subtitle lang-en">Certified Integrity</span>
+          <span class="section-subtitle lang-ar">أصالة وجودة مضمونة</span>
+          <h3 class="about-heading lang-en">The Art of Gold Craftsmanship Since 2000</h3>
+          <h3 class="about-heading lang-ar">أصالة المجوهرات منذ عام 2000</h3>
+          <div class="divider align-left"></div>
+
+          <p class="lang-en">For over two decades, <strong>Al-Nema Jewelry</strong> has been one of Jordan’s trusted destinations for exquisite jewelry and premium watches. We specialize in providing the finest selection of local designs, inspired by deep Jordanian heritage, as well as imported collections from major design capitals around the globe.</p>
+          <p class="lang-ar">لأكثر من عقدين من الزمان، تعتبر <strong>مجوهرات النعمة</strong> واحدة من الوجهات الموثوقة في الأردن للحصول على أروع الحلي والمجوهرات والساعات الفاخرة. نتميز بتقديم أرقى الموديلات المحلية المستوحاة من التراث الأردني العريق، بالإضافة إلى التشكيلات المستوردة من أرقى بيوت التصميم العالمية.</p>
+
+          <p class="lang-en">With three active branches in Irbid and Al-Mafraq, we are committed to transparent jewelry craftsmanship, friendly expert service, and budget-friendly pricing options tailored to celebrate life's most precious landmarks.</p>
+          <p class="lang-ar">من خلال فروعنا الثلاثة في إربد والمفرق، نلتزم بتقديم مصداقية تامة في صياغة ووزن الذهب، وتقديم خدمة عملاء راقية، وخيارات تناسب جميع الميزانيات لمشاركتكم أجمل لحظاتكم ومناسباتكم السعيدة.</p>
+
+          <!-- Highlights Row -->
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num">112K</span>
+              <span class="highlight-lbl lang-en">Facebook Fans</span>
+              <span class="highlight-lbl lang-ar">متابع فيسبوك</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">94%</span>
+              <span class="highlight-lbl lang-en">Recommend Rate</span>
+              <span class="highlight-lbl lang-ar">نسبة التوصية</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">100%</span>
+              <span class="highlight-lbl lang-en">Certified Gold</span>
+              <span class="highlight-lbl lang-ar">ذهب مرخص ومدموغ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches Directory Section -->
+  <section id="branches" class="branches-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle lang-en">Locate Us</span>
+        <span class="section-subtitle lang-ar">تفضلوا بزيارتنا</span>
+        <h3 class="section-title lang-en">Our Active Branches</h3>
+        <h3 class="section-title lang-ar">فروعنا الرسمية</h3>
+        <div class="divider"></div>
+      </div>
+
+      <div class="branches-grid">
+        <!-- Branch 1: Main Irbid -->
+        <article class="branch-card">
+          <div class="branch-badge lang-en"><i class="fa-solid fa-star"></i> Main Branch</div>
+          <div class="branch-badge lang-ar"><i class="fa-solid fa-star"></i> الفرع الرئيسي</div>
+          
+          <h4 class="branch-name lang-en">Irbid - King Talal Street</h4>
+          <h4 class="branch-name lang-ar">إربد - شارع الملك طلال</h4>
+          
+          <div class="branch-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <span class="lang-en">Irbid City Center, King Talal Street, next to Qasimiyya Al-Foul Restaurant, Jordan</span>
+            <span class="lang-ar">اربد وسط البلد، شارع الملك طلال، بجانب مطعم قاسمية الفوال</span>
+          </div>
+
+          <div class="branch-detail">
+            <i class="fa-solid fa-phone"></i>
+            <span class="lang-en">Phone: 07 9293 9196</span>
+            <span class="lang-ar">الهاتف: 0792939196</span>
+          </div>
+
+          <div class="branch-actions">
+            <a href="tel:0792939196" class="btn-branch-action"><i class="fa-solid fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/962792939196" target="_blank" class="btn-branch-action btn-wa"><i class="fa-brands fa-whatsapp"></i> Chat WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Branch 2: New Amman Complex -->
+        <article class="branch-card">
+          <div class="branch-badge lang-en">Newer Branch</div>
+          <div class="branch-badge lang-ar">الفرع الجديد</div>
+
+          <h4 class="branch-name lang-en">Irbid - New Amman Complex</h4>
+          <h4 class="branch-name lang-ar">إربد - مجمع عمان الجديد</h4>
+
+          <div class="branch-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <span class="lang-en">New Amman Complex area, next to Qashtota Sweets, Irbid, Jordan</span>
+            <span class="lang-ar">اربد، مجمع عمان الجديد، بجانب حلويات قشطوطة</span>
+          </div>
+
+          <div class="branch-detail">
+            <i class="fa-solid fa-phone"></i>
+            <span class="lang-en">Phone: 07 7705 5855</span>
+            <span class="lang-ar">الهاتف: 0777055855</span>
+          </div>
+
+          <div class="branch-actions">
+            <a href="tel:0777055855" class="btn-branch-action"><i class="fa-solid fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/962777055855" target="_blank" class="btn-branch-action btn-wa"><i class="fa-brands fa-whatsapp"></i> Chat WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Branch 3: Al-Mafraq -->
+        <article class="branch-card">
+          <div class="branch-badge lang-en">Historical Branch</div>
+          <div class="branch-badge lang-ar">الفرع التاريخي</div>
+
+          <h4 class="branch-name lang-en">Al-Mafraq - Gold Market</h4>
+          <h4 class="branch-name lang-ar">المفرق - سوق الصاغة والذهب</h4>
+
+          <div class="branch-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <span class="lang-en">Al-Mafraq City, Al-Badu Street, Abu Nayel Building, Gold Market</span>
+            <span class="lang-ar">مدينة المفرق، شارع البدو، عمارة أبو نايل، سوق الذهب</span>
+          </div>
+
+          <div class="branch-detail">
+            <i class="fa-solid fa-phone"></i>
+            <span class="lang-en">Phone: 07 7757 7740 / 07 9293 9196</span>
+            <span class="lang-ar">الهاتف: 0777577740 / 0792939196</span>
+          </div>
+
+          <div class="branch-actions">
+            <a href="tel:0777577740" class="btn-branch-action"><i class="fa-solid fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/962792939196" target="_blank" class="btn-branch-action btn-wa"><i class="fa-brands fa-whatsapp"></i> Chat WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle lang-en">Client Feedback</span>
+        <span class="section-subtitle lang-ar">آراء وتجارب عملائنا</span>
+        <h3 class="section-title lang-en">Loved by 112,000+ Customers</h3>
+        <h3 class="section-title lang-ar">كلمات من القلب وثقة نعتز بها</h3>
+        <div class="divider"></div>
+      </div>
+
+      <div class="testimonials-slider-container">
+        <!-- Static Carousel Items - Toggled by Javascript for infinite loops -->
+        <div class="testimonial-slide active" id="slide-0">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text lang-en">"Mashallah, every piece at Al-Nema is more beautiful than the other. Their customer service is top-notch. All respect and appreciation for the Irbid branch team!"</p>
+          <p class="testimonial-text lang-ar">"بسم الله ما شاء الله كل قطعه عندكم احلى من الثانيه وتعامل في قمة الاناقه كل الاحترام والتقدير لكم محل النعمه فرع اربد ❤️"</p>
+          <div class="star-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <h5 class="customer-name lang-en">Ferial Al-Ajlouni</h5>
+          <h5 class="customer-name lang-ar">فريال العجلوني</h5>
+          <span class="customer-location lang-en">Irbid, Jordan</span>
+          <span class="customer-location lang-ar">إربد، الأردن</span>
+        </div>
+
+        <div class="testimonial-slide" id="slide-1">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text lang-en">"Mashallah, the gold is extremely distinct and unique at Al-Nema Jewelry. Highly recommended!"</p>
+          <p class="testimonial-text lang-ar">"ماشاءالله لذهب المميز عند مجوهرات النعمه"</p>
+          <div class="star-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <h5 class="customer-name lang-en">Emad Al-Zoubi</h5>
+          <h5 class="customer-name lang-ar">عماد الزعبي</h5>
+          <span class="customer-location lang-en">Jordan</span>
+          <span class="customer-location lang-ar">الأردن</span>
+        </div>
+
+        <div class="testimonial-slide" id="slide-2">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <p class="testimonial-text lang-en">"All of your designs are distinct and highly creative. I always find what I'm looking for."</p>
+          <p class="testimonial-text lang-ar">"كل قطعكم مميزة ومبهرة"</p>
+          <div class="star-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <h5 class="customer-name lang-en">Rosa Ward</h5>
+          <h5 class="customer-name lang-ar">روزا وارد</h5>
+          <span class="customer-location lang-en">Amman, Jordan</span>
+          <span class="customer-location lang-ar">عمان، الأردن</span>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="control-btn" onclick="prevTestimonial()" aria-label="Previous Slide"><i class="fa-solid fa-arrow-left"></i></button>
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active" onclick="currentTestimonial(0)"></span>
+          <span class="dot" onclick="currentTestimonial(1)"></span>
+          <span class="dot" onclick="currentTestimonial(2)"></span>
+        </div>
+        <button class="control-btn" onclick="nextTestimonial()" aria-label="Next Slide"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Information Area -->
+        <div class="contact-info-block">
+          <span class="section-subtitle lang-en">Get in Touch</span>
+          <span class="section-subtitle lang-ar">تواصل معنا</span>
+          <h3 class="contact-title lang-en">Ready to Visit or Order?</h3>
+          <h3 class="contact-title lang-ar">يسعدنا تواصلكم واستفساراتكم</h3>
+          <p class="contact-lead-text lang-en">Have a question about a piece or want to place an order? Drop us a message, or chat directly via social channels.</p>
+          <p class="contact-lead-text lang-ar">هل لديكم استفسار عن قطعة معينة أو تودون طلبها؟ أرسلوا لنا رسالة، أو تواصلوا معنا مباشرة عبر منصات التواصل الاجتماعي.</p>
+
+          <div class="contact-methods">
+            <a href="tel:0792939196" class="contact-method-item">
+              <span class="method-icon"><i class="fa-solid fa-phone-volume"></i></span>
+              <div class="method-details">
+                <h5 class="lang-en">Call Hotline</h5>
+                <h5 class="lang-ar">اتصل بالهاتف</h5>
+                <p>+962 7 9293 9196</p>
+              </div>
+            </a>
+            
+            <a href="https://wa.me/962792939196" target="_blank" class="contact-method-item">
+              <span class="method-icon icon-whatsapp"><i class="fa-brands fa-whatsapp"></i></span>
+              <div class="method-details">
+                <h5 class="lang-en">WhatsApp Direct</h5>
+                <h5 class="lang-ar">واتساب مباشر</h5>
+                <p>+962 7 9293 9196</p>
+              </div>
+            </a>
+
+            <a href="https://facebook.com/Nema.Jewelery" target="_blank" class="contact-method-item">
+              <span class="method-icon icon-facebook"><i class="fa-brands fa-facebook-f"></i></span>
+              <div class="method-details">
+                <h5 class="lang-en">Facebook Messenger</h5>
+                <h5 class="lang-ar">رسائل فيسبوك</h5>
+                <p>مجوهرات النعمة</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="contact-form-block">
+          <form id="jewelry-contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group-full">
+                <label for="form-name">
+                  <span class="lang-en">Your Full Name</span>
+                  <span class="lang-ar">الاسم الكامل</span>
+                </label>
+                <input type="text" id="form-name" required placeholder="Ferial Al-Ajlouni">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-phone">
+                  <span class="lang-en">Phone Number</span>
+                  <span class="lang-ar">رقم الهاتف</span>
+                </label>
+                <input type="tel" id="form-phone" required placeholder="079XXXXXXX">
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">
+                  <span class="lang-en">Interest Category</span>
+                  <span class="lang-ar">القسم المطلوب</span>
+                </label>
+                <select id="form-subject">
+                  <option value="bracelets">Bracelets (أساور)</option>
+                  <option value="necklaces">Necklaces (قلادات)</option>
+                  <option value="rings">Rings (خواتم)</option>
+                  <option value="bridal">Bridal Sets (أطقم عروس)</option>
+                  <option value="general">General Inquiry (استفسار عام)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group-full">
+              <label for="form-message">
+                <span class="lang-en">Your Message</span>
+                <span class="lang-ar">تفاصيل استفساركم</span>
+              </label>
+              <textarea id="form-message" rows="4" required placeholder="Inquire about custom designs, dimensions or prices..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit-gold" id="form-submit-btn">
+              <span class="lang-en"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+              <span class="lang-ar"><i class="fa-solid fa-paper-plane"></i> إرسال الاستفسار</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Al-Nema Logo" class="footer-logo">
+        <h4 class="lang-en">Al-Nema Jewelry</h4>
+        <h4 class="lang-ar">مجوهرات النعمة</h4>
+        <p class="lang-en">Bringing you the finest local and imported gold and watches in Jordan. Est. 2000.</p>
+        <p class="lang-ar">نقدم لكم أرقى الحلي والمجوهرات والساعات المحلية والمستوردة في الأردن منذ عام 2000.</p>
+      </div>
+
+      <div class="footer-links">
+        <h5 class="lang-en">Quick Navigation</h5>
+        <h5 class="lang-ar">روابط سريعة</h5>
+        <ul>
+          <li><a href="#home"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a></li>
+          <li><a href="#collections"><span class="lang-en">Collections</span><span class="lang-ar">التشكيلات</span></a></li>
+          <li><a href="#about"><span class="lang-en">Our Story</span><span class="lang-ar">قصتنا</span></a></li>
+          <li><a href="#branches"><span class="lang-en">Branches</span><span class="lang-ar">فروعنا</span></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials-block">
+        <h5 class="lang-en">Follow Our News</h5>
+        <h5 class="lang-ar">تابعونا على منصاتنا</h5>
+        <div class="footer-social-icons">
+          <a href="https://facebook.com/Nema.Jewelery" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/al.nema.jewelery" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/962792939196" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://wa.me/962792939196" target="_blank" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger"></i></a>
+        </div>
+        <p class="followers-count lang-en"><i class="fa-solid fa-users"></i> 112,000 Facebook followers</p>
+        <p class="followers-count lang-ar"><i class="fa-solid fa-users"></i> 112 ألف متابع على فيسبوك</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="lang-en">&copy; 2026 Al-Nema Jewelry. All Rights Reserved. Made for Jordan's finest taste.</p>
+        <p class="lang-ar">&copy; 2026 مجوهرات النعمة. جميع الحقوق محفوظة. صُمم لأصحاب الذوق الرفيع.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic Modal for Video Reels (Popup) -->
+  <div class="modal" id="video-modal">
+    <div class="modal-content">
+      <button class="close-modal-btn" onclick="closeVideoModal()">&times;</button>
+      <div class="video-modal-body">
+        <div class="video-player-container">
+          <!-- Animated Golden Loading Circle -->
+          <div class="video-loading" id="video-loading">
+            <div class="spinner"></div>
+            <p class="lang-en">Loading Video Reel...</p>
+            <p class="lang-ar">جاري تحميل مقطع الفيديو...</p>
+          </div>
+          <!-- Simulated Video Frame -->
+          <img src="" id="modal-video-poster" alt="Video Poster">
+          <!-- Video Control Bar Overlay -->
+          <div class="video-controls">
+            <button class="control-play-btn"><i class="fa-solid fa-pause"></i></button>
+            <div class="progress-bar-sim"><div class="progress-fill-sim"></div></div>
+            <span class="video-time">0:04 / 0:15</span>
+          </div>
+        </div>
+        <div class="video-info-overlay">
+          <h4 id="modal-video-title-en" class="lang-en">Product Showcase Video</h4>
+          <h4 id="modal-video-title-ar" class="lang-ar">فيديو عرض المنتج</h4>
+          <p class="lang-en">Original video posted on Al-Nema Jewelry Facebook reels. Order now by WhatsApp.</p>
+          <p class="lang-ar">الفيديو الأصلي متوفر على ريلز صفحة فيسبوك. اطلب الآن بالضغط على الزر أدناه.</p>
+          <a href="https://wa.me/962792939196" target="_blank" class="btn-whatsapp-modal">
+            <i class="fa-brands fa-whatsapp"></i> <span class="lang-en">Inquire About This Piece</span><span class="lang-ar">استفسر عن هذه القطعة</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dynamic Modal for Form Submission Success -->
+  <div class="modal-success" id="success-modal">
+    <div class="success-content">
+      <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h4 class="lang-en">Thank You!</h4>
+      <h4 class="lang-ar">شكراً لكم!</h4>
+      <p class="lang-en">Your inquiry has been successfully sent. We will contact you shortly.</p>
+      <p class="lang-ar">تم إرسال استفساركم بنجاح. سنتواصل معكم في أقرب وقت ممكن.</p>
+      <button class="btn-close-success" onclick="closeSuccessModal()">
+        <span class="lang-en">Done</span>
+        <span class="lang-ar">حسناً</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
