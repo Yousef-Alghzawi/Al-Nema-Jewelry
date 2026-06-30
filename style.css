@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Al-Nema Jewelry - Premium Luxury Stylesheet (High Opaqueness)
+   Al-Nema Jewelry - Premium Luxury Stylesheet (High Opaqueness & Rich Animations)
    ========================================================================== */
 
 /* Google Fonts Import */
@@ -158,6 +158,7 @@ img {
   border-radius: 50%;
   border: 2px solid var(--gold-primary);
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+  animation: logoPulse 4s infinite ease-in-out;
 }
 
 .brand-text {
@@ -198,17 +199,12 @@ img {
   content: '';
   position: absolute;
   bottom: 0;
-  left: 0;
+  left: 50%;
   width: 0;
   height: 2px;
   background-color: var(--gold-primary);
   transition: var(--transition-smooth);
-}
-
-/* Handle RTL underlines naturally */
-html[lang="ar"] .nav-link::after {
-  left: auto;
-  right: 0;
+  transform: translateX(-50%);
 }
 
 .nav-link:hover, .nav-link.active {
@@ -220,18 +216,49 @@ html[lang="ar"] .nav-link::after {
 }
 
 .btn-gold-outline {
-  border: 1px solid var(--gold-primary);
+  border: 1.5px solid var(--gold-primary);
   padding: 8px 18px;
   border-radius: 25px;
   color: var(--gold-primary);
   font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
   transition: var(--transition-smooth);
 }
 
+.btn-gold-outline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--gold-gradient);
+  z-index: -1;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[lang="ar"] .btn-gold-outline::before {
+  transform-origin: left;
+}
+
+.btn-gold-outline:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+html[lang="ar"] .btn-gold-outline:hover::before {
+  transform: scaleX(1);
+  transform-origin: right;
+}
+
 .btn-gold-outline:hover {
-  background-color: var(--gold-primary);
   color: var(--bg-darker);
-  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+  border-color: transparent;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
 }
 
 /* Integrated Language Toggle in Header */
@@ -254,6 +281,7 @@ html[lang="ar"] .nav-link::after {
   background: var(--gold-primary);
   color: var(--bg-darker);
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.35);
+  transform: scale(1.03);
 }
 
 .mobile-menu-btn {
@@ -402,6 +430,7 @@ html[lang="ar"] .mobile-drawer {
 
 .hero-content {
   max-width: 650px;
+  animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .badge-gold {
@@ -454,7 +483,33 @@ html[lang="ar"] .hero-title {
   align-items: center;
   gap: 10px;
   box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
   transition: var(--transition-smooth);
+}
+
+/* Luxury Shimmer Sweep Effect */
+.btn-gold::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100-percent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.75s ease-in-out;
+  z-index: 2;
+}
+
+.btn-gold:hover::before {
+  left: 150%;
 }
 
 .btn-gold:hover {
@@ -481,6 +536,7 @@ html[lang="ar"] .hero-title {
   background: rgba(255, 255, 255, 0.1);
   border-color: var(--gold-primary);
   color: var(--gold-primary);
+  transform: translateY(-2px);
 }
 
 /* Icon Direction Handler based on document direction */
@@ -559,6 +615,7 @@ html[lang="ar"] .icon-dir {
   color: var(--bg-darker);
   border-color: var(--gold-primary);
   box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+  transform: translateY(-1px);
 }
 
 .products-grid {
@@ -582,6 +639,7 @@ html[lang="ar"] .icon-dir {
   transform: translateY(-8px);
   border-color: rgba(212, 175, 55, 0.45);
   box-shadow: var(--shadow-gold-hover);
+  animation: goldBreathe 3s infinite ease-in-out;
 }
 
 .product-img-wrapper {
@@ -726,6 +784,7 @@ html[lang="ar"] .badge-card {
   background-color: #25d366;
   color: var(--text-white);
   box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  transform: translateY(-1px);
 }
 
 .collection-cta-bottom {
@@ -757,6 +816,7 @@ html[lang="ar"] .badge-card {
   align-items: center;
   gap: 10px;
   color: var(--text-white);
+  transition: var(--transition-smooth);
 }
 
 .fb-btn {
@@ -764,15 +824,17 @@ html[lang="ar"] .badge-card {
 }
 .fb-btn:hover {
   background-color: #166fe5;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(24, 119, 242, 0.3);
 }
 
 .ig-btn {
   background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
 }
 .ig-btn:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   filter: brightness(1.1);
+  box-shadow: 0 5px 15px rgba(220, 39, 67, 0.3);
 }
 
 /* ==========================================================================
@@ -802,6 +864,11 @@ html[lang="ar"] .badge-card {
   width: 100%;
   height: 480px;
   object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.about-img-container:hover .showroom-img {
+  transform: scale(1.02);
 }
 
 .about-experience-badge {
@@ -816,6 +883,7 @@ html[lang="ar"] .badge-card {
   box-shadow: 0 10px 25px rgba(0,0,0,0.3);
   display: flex;
   flex-direction: column;
+  animation: float 4s ease-in-out infinite;
 }
 
 html[lang="ar"] .about-experience-badge {
@@ -968,6 +1036,7 @@ html[lang="ar"] .about-experience-badge {
 .btn-branch-action:hover {
   border-color: var(--gold-primary);
   color: var(--gold-primary);
+  transform: translateY(-2px);
 }
 
 .btn-wa {
@@ -1076,6 +1145,7 @@ html[lang="ar"] .testimonial-text {
 .control-btn:hover {
   border-color: var(--gold-primary);
   color: var(--gold-primary);
+  transform: scale(1.05);
 }
 
 .slider-dots {
@@ -1144,7 +1214,7 @@ html[lang="ar"] .testimonial-text {
 .contact-method-item:hover {
   border-color: rgba(212, 175, 55, 0.45);
   box-shadow: var(--shadow-gold);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
 }
 
 .method-icon {
@@ -1158,6 +1228,11 @@ html[lang="ar"] .testimonial-text {
   align-items: center;
   justify-content: center;
   font-size: 1.25rem;
+  transition: var(--transition-smooth);
+}
+
+.contact-method-item:hover .method-icon {
+  transform: rotate(10deg) scale(1.05);
 }
 
 .icon-whatsapp {
@@ -1213,12 +1288,37 @@ form {
   font-weight: 700;
   font-size: 1rem;
   cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
   transition: var(--transition-smooth);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
   box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-submit-gold::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100-percent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.75s ease-in-out;
+  z-index: 2;
+}
+
+.btn-submit-gold:hover::before {
+  left: 150%;
 }
 
 .btn-submit-gold:hover {
@@ -1315,6 +1415,7 @@ form {
   border-color: var(--gold-primary);
   color: var(--gold-primary);
   box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+  transform: translateY(-2px);
 }
 
 .followers-count {
@@ -1597,6 +1698,59 @@ form {
   background: var(--gold-gradient-hover);
 }
 
+
+/* ==========================================================================
+   CSS Keyframes Animations
+   ========================================================================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logoPulse {
+  0% {
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+    border-color: var(--gold-primary);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.5);
+    border-color: var(--gold-light);
+  }
+  100% {
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+    border-color: var(--gold-primary);
+  }
+}
+
+@keyframes goldBreathe {
+  0% {
+    border-color: var(--glass-border);
+  }
+  50% {
+    border-color: rgba(212, 175, 55, 0.5);
+  }
+  100% {
+    border-color: var(--glass-border);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
 
 /* ==========================================================================
    Responsive Breakpoints
